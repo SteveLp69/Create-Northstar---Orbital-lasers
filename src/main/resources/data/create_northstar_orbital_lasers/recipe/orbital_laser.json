@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#P#",
+    "#L#",
+    "#G#"
+  ],
+  "key": {
+    "#": {
+      "item": "create:brass_sheet"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "L": {
+      "item": "create_northstar_orbital_lasers:laser_core"
+    },
+    "G": {
+      "item": "create_northstar_orbital_lasers:protected_glass"
+    }
+  },
+  "result": {
+    "id": "create_northstar_orbital_lasers:orbital_laser"
+  }
+}

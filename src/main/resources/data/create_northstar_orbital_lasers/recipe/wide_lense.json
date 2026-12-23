@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#B#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "create_northstar_orbital_lasers:basic_lense"
+    }
+  },
+  "result": {
+    "id": "create_northstar_orbital_lasers:wide_lense"
+  }
+}

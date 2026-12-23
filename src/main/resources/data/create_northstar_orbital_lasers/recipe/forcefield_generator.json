@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#P#",
+    "#S#",
+    "EpE"
+  ],
+  "key": {
+    "#": {
+      "item": "create:brass_ingot"
+    },
+    "P": {
+      "item": "create_northstar_orbital_lasers:protected_glass"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "p": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "id": "create_northstar_orbital_lasers:forcefield_generator"
+  }
+}

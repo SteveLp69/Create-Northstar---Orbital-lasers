@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "enabled=false": {
+      "model": "create_northstar_orbital_lasers:block/forcefield_generator/off"
+    },
+    "enabled=true": {
+      "model": "create_northstar_orbital_lasers:block/forcefield_generator/on"
+    }
+  }
+}

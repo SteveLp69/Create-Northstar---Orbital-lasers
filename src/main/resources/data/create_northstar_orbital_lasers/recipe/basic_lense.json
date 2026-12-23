@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "create_northstar_orbital_lasers:protected_glass"
+    }
+  },
+  "result": {
+    "id": "create_northstar_orbital_lasers:basic_lense"
+  }
+}

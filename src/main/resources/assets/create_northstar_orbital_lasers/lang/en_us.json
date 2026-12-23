@@ -1,0 +1,17 @@
+{
+  "itemGroup.create_northstar_orbital_lasers": "Create: Northstar - Orbital lasers",
+
+  "block.create_northstar_orbital_lasers.orbital_laser": "Orbital laser",
+  "block.create_northstar_orbital_lasers.forcefield_generator": "Forcefield generator",
+  "block.create_northstar_orbital_lasers.protected_glass": "Protected glass",
+
+  "item.create_northstar_orbital_lasers.laser_core": "Laser core",
+
+  "item.create_northstar_orbital_lasers.orbital_lense": "Orbital lense",
+  "item.create_northstar_orbital_lasers.wide_lense": "Wide lense",
+  "item.create_northstar_orbital_lasers.basic_lense": "Basic lense",
+  "item.create_northstar_orbital_lasers.focus_lense": "Focus lense",
+
+
+  "block.create_northstar_orbital_lasers.forcefield": "Forcefield"
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "has_lense=false": {
+      "model": "create_northstar_orbital_lasers:block/orbital_laser"
+    },
+    "has_lense=true": {
+      "model": "create_northstar_orbital_lasers:block/orbital_laser_lense"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#H#",
+    "#o#",
+    "#P#"
+  ],
+  "key": {
+    "#": {
+      "item": "northstar:titanium_sheet"
+    },
+    "H": {
+      "item": "northstar:hardened_precision_mechanism"
+    },
+    "o": {
+      "item": "northstar:polished_diamond"
+    },
+    "P": {
+      "item": "create_northstar_orbital_lasers:protected_glass"
+    }
+  },
+  "result": {
+    "id": "create_northstar_orbital_lasers:laser_core"
+  }
+}

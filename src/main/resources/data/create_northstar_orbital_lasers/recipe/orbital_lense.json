@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "create_northstar_orbital_lasers:wide_lense"
+  },
+  "addition": {
+    "item": "northstar:titanium_ingot"
+  },
+  "result": {
+    "id": "create_northstar_orbital_lasers:orbital_lense"
+  }
+}

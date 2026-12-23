@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "o#o",
+    "#B#",
+    "o#o"
+  ],
+  "key": {
+    "o": {
+      "item": "minecraft:diamond"
+    },
+    "#": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "B": {
+      "item": "create_northstar_orbital_lasers:basic_lense"
+    }
+  },
+  "result": {
+    "id": "create_northstar_orbital_lasers:focus_lense"
+  }
+}

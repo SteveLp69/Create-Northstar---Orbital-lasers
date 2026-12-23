@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "create_northstar_orbital_lasers:block/protected_glass"
+    }
+  }
+}
